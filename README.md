@@ -1,5 +1,12 @@
 # RISC-V Hardware Encryption on FPGA
 
+> Team graduation project at King Saud University (CEN 492/493), forked from [Rayan-Shareefi](https://github.com/Rayan-Shareefi/RISC-V-Hardware-Encryption-on-FPGA).
+
+## My Role (Khalid Alsalem)
+
+Crypto team: worked on the cryptographic hardware units (ChaCha20, Poly1305, Keccak/SHA-3) in VHDL and their testbenches, and fixed the Keccak testbench by moving it to VHDL-2008.
+
+
 A small RISC-V processor on an FPGA chip, with encryption hardware I added to it.
 It encrypts a 110 KB picture in **0.064 seconds instead of 4.6 seconds**, 72 times faster
 than the same processor can do it in software.
